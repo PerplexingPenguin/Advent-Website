@@ -21,6 +21,40 @@
   <button id="hangBtn">hang an ornament!</button>
   <button id="cancelBtn" class="outline" hidden>cancel :(</button>
 
+  <dialog id="writeBox">
+    <form id="form">
+      <h2>write me a message!</h2>
+
+      <p>pick ur ornament!!</p>
+      <div id="picker">
+        <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
+        <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
+        <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+      </div>
+
+      <label for="nameInput">your name</label>
+      <input id="nameInput" type="text" maxlength="30" required>
+
+      <label for="messageInput">your message</label>
+      <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+      <p>P.S. everyone can read messages left on this tree!</p>
+
+      <button type="submit" id="submitBtn">hang ur ornament!</button>
+      <button type="button" id="cancelBtn">cancel</button>
+
+    </form>
+  </dialog>
+
+  <dialog id="readBox">
+    <img alt="" id="readGift" width="80">
+    <p id="readMessage"></p>
+    <p id="readName" class="note"></p>
+    <button id="closeButton">close</button>
+  </dialog>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
