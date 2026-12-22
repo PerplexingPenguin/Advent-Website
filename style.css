@@ -46,12 +46,13 @@ button {
 
 .gift {
   position: absolute;
-  width: 10%;
+  width: 16.5%;
   transform: translate(-50%, -50%);
 }
 
 .gift:hover {
   transform: translate(-50%, -50%), scale(1.2);
+  cursor: pointer;
 }
 
 #tree.placing .gift {
@@ -70,8 +71,8 @@ button {
 }
 
 #picker img {
-  width: 56px;
-  height: 56px;
+  width: 100px;
+  height: 100px;
   padding: 4px;
   object-fit: contain;
   border: 3px solid transparet;
@@ -82,4 +83,38 @@ button {
 #picker input:checked+img {
   border-color: darkslateblue;
   background: #e5f3e9;
+}
+
+#writeBox,
+#readBox {
+  background: #eee3e3;
+  border-radius: 12px;
+  color: inherit;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+#nameInput,
+#messageInput {
+  border: 2px solid darkslateblue;
+  border-radius: 10px;
+  color: inherit;
+  font-family: inherit;
+  padding: 16px;
+}
+
+#readName {
+  font-size: 15px;
+  font-style: italic;
+}
+
+.note {
+  color: black;
+  font-size: 12px;
 }
