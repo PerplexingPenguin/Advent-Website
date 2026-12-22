@@ -16,10 +16,11 @@
   <div id="tree">
     <img src="tree.png" id="treeImg" alt="christmas tree">
   </div>
-  <p id="hint" hidden>tap the tree where you want your ornament!</p>
+
 
   <button id="hangBtn">hang an ornament!</button>
-  <button id="cancelBtn" class="outline" hidden>cancel :(</button>
+  <button id="cancelBtn" hidden>cancel</button>
+  <p id="hint" hidden>tap the tree where you want your ornament!</p>
 
   <dialog id="writeBox">
     <form id="form">
@@ -37,9 +38,9 @@
 
       <label for="messageInput">your message</label>
       <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
-      <p>P.S. everyone can read messages left on this tree!</p>
+      <p class="note">P.S. everyone can read messages left on this tree!</p>
 
-      <button type="submit" id="submitBtn">hang ur ornament!</button>
+      <button type="submit">hang ur ornament!</button>
       <button type="button" id="cancelBtn">cancel</button>
 
     </form>
@@ -49,7 +50,7 @@
     <img alt="" id="readGift" width="80">
     <p id="readMessage"></p>
     <p id="readName" class="note"></p>
-    <button id="closeButton">close</button>
+    <button id="closeBtn">close</button>
   </dialog>
 
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>

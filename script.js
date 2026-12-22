@@ -3,12 +3,10 @@ const firebaseConfig = {
   authDomain: "my-tree-c8836.firebaseapp.com",
   databaseURL: "https://my-tree-c8836-default-rtdb.firebaseio.com",
   projectId: "my-tree-c8836",
-  storageBucket: "my-tree-c8836.firebasestorage.app",
-  messagingSenderId: "967105663907",
   appId: "1:967105663907:web:6414dfc8b33dab9ffe8016"
 };
 
-firebaseConfig.initializeApp(firebaseConfig);
+firebase.initializeApp(firebaseConfig);
 const notebook = firebase.database().ref("gifts");
 
 const tree = document.getElementById("tree");
@@ -45,7 +43,7 @@ function showGift(gift) {
     readGift.src = gift.picture;
     readMessage.textContent = gift.message;
     readName.textContent = "from " + gift.name;
-    readBox.showModal;
+    readBox.showModal();
   });
 
   tree.appendChild(image);
@@ -84,7 +82,6 @@ tree.addEventListener("click", function (event) {
   tapY = Math.round((event.clientY - box.top) / box.height * 100);
 
   stopPlacing();
-
   writeBox.showModal();
 });
 
@@ -104,7 +101,7 @@ form.addEventListener("submit", function (event) {
   writeBox.close();
 });
 
-formCancel.addEventListener("click", function () {
+cancelBtn.addEventListener("click", function () {
   writeBox.close();
 });
 
